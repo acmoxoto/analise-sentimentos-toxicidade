@@ -54,6 +54,11 @@ analise-sentimentos-toxicidade/
 3. Execute o script principal: `python src/analise_sentimentos.py`
 4. Consulte os notebooks para análises específicas
 
+Ou 
+
+### 🛠️ Link para o Colab
+ https://colab.research.google.com/drive/1pV9LAVvcfQSUKkHFtatw2SLVsSq6kNHS?usp=sharing
+
 ### 👥 Autores
 1. **Rute Oliveira de Almeida** - UFAM - rute.almeida@ufam.edu.br
 2. **Ana Cláudia de Araújo Moxotó** - UFAM - anaclaudiamoxoto@ufam.edu.br
