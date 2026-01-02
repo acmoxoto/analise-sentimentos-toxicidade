@@ -46,7 +46,7 @@ analise-sentimentos-toxicidade/
 ├── analise_sentimentos.py
 └── data/
     └── Base_Greta.txt
-    
+```
 
 ### 🛠️ Como Usar
 1. Clone o repositório
